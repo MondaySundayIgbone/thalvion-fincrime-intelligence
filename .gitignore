@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+.env
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Confidential data
+data/raw/
+data/private/
+
+# Nested repository
+/thalvion-fincrime-intelligence/
