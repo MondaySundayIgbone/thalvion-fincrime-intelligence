@@ -1,0 +1,6 @@
+trans_id,fraud_probability,potential_loss,false_decline_cost
+TX001,0.2,100,20
+TX002,0.15,500,30
+TX003,0.4,2000,100
+TX004,0.01,5000,25
+TX005,0.7,250,50
